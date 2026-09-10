@@ -7,3 +7,8 @@ Welcome to the tools wiki!
 ## styles
 
 midjourney [styles_top](https://www.midjourney.com/explore?tab=styles_top)
+
+
+IP 位址查詢
+
+[whoami.moe](https://whoami.moe/)
